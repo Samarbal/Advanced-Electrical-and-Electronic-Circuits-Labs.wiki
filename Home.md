@@ -1,7 +1,7 @@
 # Welcome to the Advanced-Electrical-and-Electronic-Circuits-Labs wiki!
 
 
-Welcome! This wiki contains detailed documentation of my lab work in the "Advanced Electrical and Electronic Circuits" course.
+Welcome! This wiki contains detailed documentation of my lab work in the **"Advanced Electrical and Electronic Circuits"** course.
 
 
 ## 📂 Labs Overview
