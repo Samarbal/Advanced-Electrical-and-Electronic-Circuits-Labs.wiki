@@ -156,4 +156,31 @@ Both `3 + 4j` and `3 + 4i` are valid.
 ![Phasor Addition](https://github.com/user-attachments/assets/b41df1b6-6716-4749-90a5-bc2f5aaffe1f)
 
 
+## Homework:
+
+	1. How does the phasor simplify AC circuit analysis compared to time-domain methods? 
+
+	- Phasors make AC analysis much easier by turning complex differential equations into simple algebra.
+
+	 - We represent the signals as rotating vectors (phasors), instead of sine waves. This way, we can use Ohm’s Law with complex numbers and treat capacitors and inductors just like resistors — but with impedance
+
+	- Calculations on voltages or currents becomes as easy as adding complex numbers.
+
+
+	2. What happens to impedance in an RLC circuit at resonance? Verify using MATLAB 
+
+	- The inductive and capacitive reactance cancel each other out.
+
+	- So the total impedance = R ; low resistance , max current , no phase difference between the voltage and the current ;
+
+	- Resonant frequency formula: f=1/(2π√LC)
+
+![image](https://github.com/user-attachments/assets/1e0c81dd-64b8-43f8-90f8-c84303b245f6)
+
+      3. If two phasors are 180° apart, what is the magnitude of their resultant? 
+	-  They will be in exact opposition direction in the complex plane 
+	- And when we sum them they will be subtracted because they are in the same line 
+
+
+
 
