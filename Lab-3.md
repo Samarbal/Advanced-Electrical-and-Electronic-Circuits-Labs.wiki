@@ -9,7 +9,7 @@
 • Analyze impedance in RLC circuits using phasors.
 
 
-## 🔍 Introduction — Key Points
+##  Introduction — Key Points
 
 ⚙️ **1. The Challenge of Time-Domain Analysis**
 
@@ -185,3 +185,12 @@ Both `3 + 4j` and `3 + 4i` are valid.
 ![image](https://github.com/user-attachments/assets/5376f4b3-daf1-42cd-afca-524d30f3841f)
 
 
+## Further Reading:
+
+https://www.linkedin.com/pulse/phasor-streamlining-ac-analysis-1-yud-buana-ydolc/
+
+https://www.geeksforgeeks.org/physics/phasors/
+
+https://www.electronics-tutorials.ws/accircuits/phasors.html
+
+https://www.electronics-tutorials.ws/accircuits/series-resonance.html
