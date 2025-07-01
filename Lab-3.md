@@ -182,5 +182,6 @@ Both `3 + 4j` and `3 + 4i` are valid.
 	- And when we sum them they will be subtracted because they are in the same line 
 
 
+![image](https://github.com/user-attachments/assets/5376f4b3-daf1-42cd-afca-524d30f3841f)
 
 
